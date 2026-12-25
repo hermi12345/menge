@@ -1,4 +1,4 @@
-# Mengistu Girma Zewudie — CEO Portfolio Website
+# Mengistu Girma Zewudie — Portfolio Website
 
 **Senior Business Executive | Manufacturing and Industrial Operations**
 
