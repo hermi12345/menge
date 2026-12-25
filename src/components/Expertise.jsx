@@ -30,7 +30,7 @@ export default function Expertise() {
         <Reveal>
           <div className="exp-head">
             <div>
-              <span className="eyebrow">Our Expertise</span>
+              <span className="eyebrow">My Expertise</span>
               <h2>
                 Focused Expertise.
                 <br />

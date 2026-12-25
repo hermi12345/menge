@@ -1,0 +1,152 @@
+═══════════════════════════════════════════════════════════════
+                 WEBSITE UPLOAD GUIDE
+      Mengistu Girma Zewudie Portfolio Website
+═══════════════════════════════════════════════════════════════
+
+✅ CHANGES COMPLETED:
+  • "Our Expertise" changed to "My Expertise"
+  • "Why Choose Us" changed to "Why Choose Me"
+  • "We combine" changed to "I combine"
+  • Zip file deleted
+  • Files organized in domain-ready structure
+
+📂 FILES LOCATION:
+  C:\Users\2024pc-1\Documents\wegager\menge\public_html\
+
+This folder contains EXACTLY what should be on your server.
+
+═══════════════════════════════════════════════════════════════
+📊 FOLDER STRUCTURE (18 files total):
+═══════════════════════════════════════════════════════════════
+
+public_html/
+├── index.html                       (1 KB)
+├── assets/
+│   ├── index-CAx8b2vh.js           (178 KB)
+│   └── index-vXKthZaZ.css          (27 KB)
+├── docs/
+│   └── Mengistu-Girma-Zewudie-CV.pdf (335 KB)
+└── images/
+    ├── ai-ceo-portrait.jpg         (91 KB)
+    ├── ai-industrial-leader.jpg    (129 KB)
+    ├── factory-team-group.jpg      (456 KB)
+    ├── granite-yard-visit.jpg      (211 KB)
+    ├── image1.jpg                  (156 KB) ← NEW
+    ├── image2.jpg                  (195 KB) ← NEW
+    ├── image3.jpg                  (250 KB) ← NEW
+    ├── image4.jpg                  (359 KB) ← NEW
+    ├── mining-site-group.jpg       (288 KB)
+    ├── plant-machinery-team.jpg    (308 KB)
+    ├── plant-team-group.jpg        (341 KB)
+    ├── site-office-planning.jpg    (477 KB)
+    ├── team-discussion.jpg         (185 KB)
+    └── with-granite-slab.jpg       (427 KB)
+
+═══════════════════════════════════════════════════════════════
+METHOD 1: FTP UPLOAD (RECOMMENDED)
+═══════════════════════════════════════════════════════════════
+
+1. Download FileZilla (if needed):
+   https://filezilla-project.org/
+
+2. Connect to your server:
+   Host: mengistugirmaz.com (or your server IP)
+   Username: (your DirectAdmin username)
+   Password: (your DirectAdmin password)
+   Port: 21
+
+3. On server side (right panel):
+   Navigate to: public_html/
+   DELETE all existing files
+
+4. On local side (left panel):
+   Navigate to: C:\Users\2024pc-1\Documents\wegager\menge\public_html\
+
+5. Select ALL contents in public_html folder:
+   • index.html
+   • assets folder
+   • docs folder
+   • images folder
+
+6. Drag and drop to server's public_html/
+
+7. FileZilla will upload everything maintaining structure
+
+═══════════════════════════════════════════════════════════════
+METHOD 2: DIRECTADMIN FILE MANAGER
+═══════════════════════════════════════════════════════════════
+
+1. Login to DirectAdmin File Manager
+
+2. Navigate to: public_html/
+
+3. DELETE all existing files
+
+4. Create 3 folders:
+   • assets
+   • docs
+   • images
+
+5. Upload index.html to public_html/
+
+6. Click "assets" folder, upload:
+   From: C:\Users\2024pc-1\Documents\wegager\menge\public_html\assets\
+   • index-CAx8b2vh.js
+   • index-vXKthZaZ.css
+
+7. Go back, click "docs" folder, upload:
+   From: C:\Users\2024pc-1\Documents\wegager\menge\public_html\docs\
+   • Mengistu-Girma-Zewudie-CV.pdf
+
+8. Go back, click "images" folder, upload ALL 14 images:
+   From: C:\Users\2024pc-1\Documents\wegager\menge\public_html\images\
+   • Select all .jpg files and upload
+
+═══════════════════════════════════════════════════════════════
+AFTER UPLOAD - VERIFY
+═══════════════════════════════════════════════════════════════
+
+Visit: http://mengistugirmaz.com/
+
+Your website should:
+✓ Load with proper styling
+✓ Show all images
+✓ Portfolio gallery works
+✓ Download CV button works
+✓ Show "My Expertise" (not "Our Expertise")
+✓ Show "Why Choose Me" (not "Why Choose Us")
+
+═══════════════════════════════════════════════════════════════
+WHAT'S INCLUDED:
+═══════════════════════════════════════════════════════════════
+
+✓ CEO and Director references removed
+✓ Focus on COO and General Manager positions
+✓ 4 new images added (image1-4.jpg)
+✓ 14 total portfolio images
+✓ Downloadable CV PDF
+✓ Changed from "Our/We" to "My/I"
+✓ Fully responsive design
+✓ Production optimized
+
+═══════════════════════════════════════════════════════════════
+TIME REQUIRED:
+═══════════════════════════════════════════════════════════════
+
+FTP Method: 10-15 minutes
+DirectAdmin Method: 15-20 minutes
+
+═══════════════════════════════════════════════════════════════
+NOTES:
+═══════════════════════════════════════════════════════════════
+
+• The "public_html" folder name matches your server structure
+• Simply upload the CONTENTS of this folder to your server's public_html
+• Do NOT upload the folder itself, upload what's INSIDE it
+• This ensures the structure matches perfectly
+
+═══════════════════════════════════════════════════════════════
+
+Your website is ready to go live! 🚀
+
+═══════════════════════════════════════════════════════════════

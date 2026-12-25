@@ -23,14 +23,14 @@ export default function Achievements() {
 
           <Reveal delay={110}>
             <div className="split-text">
-              <span className="eyebrow">Why Choose Us</span>
+              <span className="eyebrow">Why Choose Me</span>
               <h2>
                 An Operator Built
                 <br />
                 Around Execution.
               </h2>
               <p>
-                We combine deep engineering expertise with a hands on, people first approach 
+                I combine deep engineering expertise with a hands on, people first approach 
                 delivering clear plans, disciplined budgets and lasting operational results.
               </p>
               <p style={{ color: 'var(--muted)' }}>
