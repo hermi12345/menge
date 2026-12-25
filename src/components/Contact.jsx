@@ -3,7 +3,7 @@ import Reveal from './Reveal.jsx';
 import { profile } from '../data/profile.jsx';
 
 export default function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', subject: 'CEO / COO / Director / General Manager opportunity', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', subject: 'COO / General Manager opportunity', message: '' });
   const [sent, setSent] = useState(false);
 
   const update = (key) => (e) => setForm((prev) => ({ ...prev, [key]: e.target.value }));
@@ -26,7 +26,7 @@ export default function Contact() {
               Let’s Build a <em style={{ color: 'var(--gold-deep)', fontStyle: 'italic' }}>Stronger Tomorrow.</em>
             </h2>
             <p className="lead">
-              Open to senior leadership opportunities as CEO, COO, Director or General Manager 
+              Open to senior leadership opportunities as COO or General Manager 
               particularly in manufacturing, FMCG and industrial operations. I would welcome the
               opportunity to discuss how I can contribute to your organisation’s objectives.
             </p>
@@ -98,7 +98,7 @@ export default function Contact() {
 
               <label htmlFor="cf-subject">Subject</label>
               <select id="cf-subject" value={form.subject} onChange={update('subject')}>
-                <option>CEO / COO / Director / General Manager opportunity</option>
+                <option>COO / General Manager opportunity</option>
                 <option>Advisory / consulting engagement</option>
                 <option>Speaking / media invitation</option>
                 <option>Other</option>

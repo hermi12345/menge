@@ -5,7 +5,7 @@ export const profile = {
   name: 'Mengistu Girma Zewudie',
   title: 'Senior Business Executive',
   titleLine: 'Manufacturing and Industrial Operations',
-  rolesLine: 'CEO  ·  COO  ·  Director  ·  General Manager',
+  rolesLine: 'COO  ·  General Manager',
   specialisation:
     'Operations leadership and performance improvement in manufacturing and FMCG',
   location: 'Addis Ababa, Ethiopia',
@@ -121,7 +121,7 @@ export const experience = [
     category: 'Plant Operations',
     tags: ['Beverages', 'Quality', 'Logistics'],
     points: [
-      'Partnered with the COO/VCEO to draft, agree and implement plant strategy and budget.',
+      'Partnered with the COO to draft, agree and implement plant strategy and budget.',
       'Led all levels of employees and managers across HR & Administration, Production, Maintenance, Quality and Logistics — ensuring compliance with product, labour, safety, environmental and CSR policies.',
       'Managed production of the Aquaddis water brand, Royal Crown Tonic, Orange, Lemon, Soda Water and Mango Juice.',
     ],
@@ -331,5 +331,29 @@ export const portfolio = [
     title: 'Site Office — Records & Planning',
     category: 'Operations',
     caption: 'At the site office desk with production records and planning documents.',
+  },
+  {
+    src: './images/image1.jpg',
+    title: 'Professional Portrait',
+    category: 'Executive Portraits',
+    caption: 'Professional portrait photograph.',
+  },
+  {
+    src: './images/image2.jpg',
+    title: 'Leadership Moment',
+    category: 'Leadership',
+    caption: 'Capturing leadership in action.',
+  },
+  {
+    src: './images/image3.jpg',
+    title: 'Operational Excellence',
+    category: 'Operations',
+    caption: 'Operational excellence in manufacturing environment.',
+  },
+  {
+    src: './images/image4.jpg',
+    title: 'Plant Operations',
+    category: 'Plant & Projects',
+    caption: 'Plant operations and project execution.',
   },
 ];

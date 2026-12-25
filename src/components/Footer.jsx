@@ -44,7 +44,7 @@ export default function Footer() {
                   ↓ Download Full CV (PDF)
                 </a>
               </li>
-              <li><a href="#experience">CEO · COO · Director · General Manager</a></li>
+              <li><a href="#experience">COO · General Manager</a></li>
               <li><a href="#credentials">Education &amp; Languages</a></li>
               <li><a href="#contact">References available on request</a></li>
             </ul>
