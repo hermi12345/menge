@@ -16,7 +16,7 @@ export default function About() {
           <Reveal>
             <div className="about-media">
               <div className="exp-chip">
-                <strong>18</strong>
+                <strong>19</strong>
                 <span>Years of experience</span>
               </div>
               <img
