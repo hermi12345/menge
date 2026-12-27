@@ -3,7 +3,7 @@ import Reveal from './Reveal.jsx';
 import { profile } from '../data/profile.jsx';
 
 export default function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', subject: 'COO / General Manager opportunity', message: '' });
+  const [form, setForm] = useState({ name: '', email: '', subject: 'General Manager opportunity', message: '' });
   const [sent, setSent] = useState(false);
 
   const update = (key) => (e) => setForm((prev) => ({ ...prev, [key]: e.target.value }));
@@ -26,7 +26,7 @@ export default function Contact() {
               Let’s Build a <em style={{ color: 'var(--gold-deep)', fontStyle: 'italic' }}>Stronger Tomorrow.</em>
             </h2>
             <p className="lead">
-              Open to senior leadership opportunities as COO or General Manager 
+              Open to senior leadership opportunities as General Manager 
               particularly in manufacturing, FMCG and industrial operations. I would welcome the
               opportunity to discuss how I can contribute to your organisation’s objectives.
             </p>
@@ -56,6 +56,16 @@ export default function Contact() {
                   <strong>Email</strong>
                   <a className="detail" href={profile.emailHref}>
                     {profile.email}
+                  </a>
+                </div>
+              </div>
+
+              <div className="contact-card">
+                <span className="ic" aria-hidden="true">👔</span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <a className="detail" href={profile.linkedin} target="_blank" rel="noreferrer">
+                    {profile.linkedinDisplay} →
                   </a>
                 </div>
               </div>
@@ -98,7 +108,7 @@ export default function Contact() {
 
               <label htmlFor="cf-subject">Subject</label>
               <select id="cf-subject" value={form.subject} onChange={update('subject')}>
-                <option>COO / General Manager opportunity</option>
+                <option>General Manager opportunity</option>
                 <option>Advisory / consulting engagement</option>
                 <option>Speaking / media invitation</option>
                 <option>Other</option>
@@ -117,6 +127,10 @@ export default function Contact() {
               <button type="submit" className="btn btn-navy" style={{ width: '100%', justifyContent: 'center' }}>
                 Send via Email →
               </button>
+              
+              <p className="form-note">
+                Note: This button opens your default email application. If you don't have one configured, please email directly at {profile.email}
+              </p>
 
               {sent && (
                 <div className="form-success" role="status">

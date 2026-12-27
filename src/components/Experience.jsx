@@ -17,7 +17,7 @@ export default function Experience() {
               Professional <span className="gold">Experience</span>
             </h2>
             <p className="lead">
-              Eighteen years across six sectors  from shift engineering at Fincha Sugar Factory to
+              Nineteen years across six sectors from production engineering at AYKA Addis to
               directing quarries, factories and a national coffee &amp; beverage portfolio.
             </p>
           </div>

@@ -23,7 +23,7 @@ export default function Achievements() {
 
           <Reveal delay={110}>
             <div className="split-text">
-              <span className="eyebrow">Why Choose Me</span>
+              <span className="eyebrow">Why Work With Me</span>
               <h2>
                 An Operator Built
                 <br />
@@ -46,7 +46,7 @@ export default function Achievements() {
           <Reveal delay={220}>
             <figure className="split-quote">
               <blockquote>
-                “Decisive leadership. Cost discipline. Cohesive teams  delivering efficiency,
+                “Decisive leadership. Cost discipline. Cohesive teams delivering efficiency,
                 quality, safety and profitability, every shift.”
               </blockquote>
               <figcaption>— Leadership Approach</figcaption>

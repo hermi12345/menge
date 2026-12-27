@@ -16,11 +16,11 @@ const cardImages = [
   './images/granite-yard-visit.jpg',
   './images/site-office-planning.jpg',
   './images/mining-site-group.jpg',
-  './images/plant-machinery-team.jpg',
-  './images/plant-team-group.jpg',
-  './images/team-discussion.jpg',
   './images/with-granite-slab.jpg',
+  './images/team-discussion.jpg',
   './images/factory-team-group.jpg',
+  './images/image2.jpg',
+  './images/image3.jpg',
 ];
 
 export default function Expertise() {

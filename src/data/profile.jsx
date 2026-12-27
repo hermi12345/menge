@@ -5,24 +5,26 @@ export const profile = {
   name: 'Mengistu Girma Zewudie',
   title: 'Senior Business Executive',
   titleLine: 'Manufacturing and Industrial Operations',
-  rolesLine: 'COO  ·  General Manager',
+  rolesLine: 'General Manager  ·  Industrial Leadership',
   specialisation:
     'Operations leadership and performance improvement in manufacturing and FMCG',
   location: 'Addis Ababa, Ethiopia',
   phoneDisplay: '+251 919 50 90 33',
   phoneHref: 'tel:+251919509033',
   whatsappHref: 'https://wa.me/251919509033',
-  email: 'kidusmengusta@gmail.com',
-  emailHref: 'mailto:kidusmengusta@gmail.com',
+  email: 'mengistu.girma@outlook.com',
+  emailHref: 'mailto:mengistu.girma@outlook.com',
+  linkedin: 'https://www.linkedin.com/in/mengistu-girma',
+  linkedinDisplay: 'linkedin.com/in/mengistu-girma',
   cvPath: './docs/Mengistu-Girma-Zewudie-CV.pdf',
   summary:
-    'Senior business executive with 18+ years of progressive leadership in heavy manufacturing, FMCG and industrial operations — advancing from plant engineering to General Manager. Proven record of directing multi-site operations, plant expansions and installations, cost-reduction programmes and large-scale industrial projects.',
+    'Senior business executive with 19 years of industrial experience in heavy manufacturing, FMCG and industrial operations advancing from plant engineering to General Manager. Proven record of directing multi site operations, plant expansions and installations, cost reduction programmes and large scale industrial projects.',
 };
 
 export const stats = [
-  { value: 18, suffix: '+', label: 'Years of leadership', sub: 'Heavy manufacturing, FMCG & industry' },
+  { value: 19, suffix: '', label: 'Years of experience', sub: 'Heavy manufacturing, FMCG & industrial operations' },
   { value: 6, suffix: '', label: 'Industry sectors', sub: 'Sugar · Mining · Beverages · Petrochemicals · Textiles · Coffee' },
-  { value: 5, suffix: '', label: 'Advisory companies', sub: 'Concurrent technical-support portfolio' },
+  { value: 4, suffix: '', label: 'Advisory companies', sub: 'Concurrent technical-support portfolio (Nov 2024 — May 2025)' },
   { value: 5, suffix: '', label: 'Languages', sub: 'Amharic · Afaan Oromo · English · Tigrigna · Turkish' },
 ];
 
@@ -42,15 +44,15 @@ export const competencies = [
   },
   {
     title: 'P&L, Budgeting & Cost Control',
-    text: 'Full accountability for budgets and cost-effective operations — a relentless focus on efficiency, waste reduction and value creation.',
+    text: 'Full accountability for budgets and cost-effective operations  a relentless focus on efficiency, waste reduction and value creation.',
   },
   {
-    title: 'Multi-Site Operations Management',
+    title: 'Multi Site Operations Management',
     text: 'Directing quarries, processing factories and production plants simultaneously, with disciplined reporting to boards and group executives.',
   },
   {
     title: 'Manufacturing & Plant Management',
-    text: 'End-to-end plant leadership across production, maintenance, quality, HR, logistics and corporate services.',
+    text: 'End to end plant leadership across production, maintenance, quality, HR, logistics and corporate services.',
   },
   {
     title: 'Process Optimisation & Efficiency',
@@ -89,19 +91,19 @@ export const experience = [
   {
     role: 'Advisor & Technical Support',
     company: 'LAYK MM General Business PLC · Lemaref Trading · Bana Dimensional Stone · Sun Flow Energy (USA)',
-    sector: 'Multi-company advisory portfolio',
+    sector: 'Multi company advisory portfolio',
     period: 'Nov 2024 — May 2025',
     location: 'Ethiopia / USA',
     category: 'Executive Leadership',
     tags: ['Advisory', 'New Ventures', 'Feasibility'],
     points: [
-      'Oversaw and implemented projects and new business ventures, providing technical support to ongoing operations across four portfolio companies.',
+      'Oversaw and implemented projects and new business ventures for four portfolio companies, providing technical support to ongoing operations.',
       'Evaluated the technical and financial feasibility of proposed projects, advising owners and management on viability and execution.',
     ],
   },
   {
     role: 'General Manager',
-    company: 'National Mining Corporation PLC — MIDROC Investment Group',
+    company: 'National Mining Corporation PLC  MIDROC Investment Group',
     sector: 'Mining, quarries & processing',
     period: 'Nov 2022 — Nov 2024',
     location: 'Ethiopia',
@@ -122,7 +124,7 @@ export const experience = [
     tags: ['Beverages', 'Quality', 'Logistics'],
     points: [
       'Partnered with the COO to draft, agree and implement plant strategy and budget.',
-      'Led all levels of employees and managers across HR & Administration, Production, Maintenance, Quality and Logistics — ensuring compliance with product, labour, safety, environmental and CSR policies.',
+      'Led all levels of employees and managers across HR & Administration, Production, Maintenance, Quality and Logistics ensuring compliance with product, labour, safety, environmental and CSR policies.',
       'Managed production of the Aquaddis water brand, Royal Crown Tonic, Orange, Lemon, Soda Water and Mango Juice.',
     ],
   },
@@ -136,7 +138,7 @@ export const experience = [
     tags: ['Packaging', 'Expansion', 'Output'],
     points: [
       'Integral part of plant operations and special new expansion projects, developing and maintaining a motivated staff.',
-      'Set, pursued and achieved budgetary and production targets — maximising daily output of preforms, caps, films and packaging machinery and improving machine performance.',
+      'Set, pursued and achieved budgetary and production targets maximising daily output of preforms, caps, films and packaging machinery and improving machine performance.',
     ],
   },
   {
@@ -148,8 +150,8 @@ export const experience = [
     category: 'Engineering',
     tags: ['Mechanical Engineering', 'Utilities', 'Maintenance'],
     points: [
-      'Led all mechanical engineering activities: cane preparation & extraction plant, oxygen plant, factory workshop, design services, irrigation pumps and village water-treatment units.',
-      'Deputised for the Deputy General Manager – Factory Operations; led steam generation and utilities teams (water treatment, compressors, power turbines & distribution).',
+      'Led all mechanical engineering activities: cane preparation & extraction plant, oxygen plant, factory workshop, design services, irrigation pumps and village water treatment units.',
+      'Deputised for the Deputy General Manager Factory Operations; led steam generation and utilities teams (water treatment, compressors, power turbines & distribution).',
       'Prepared annual to daily plans, budgets and reports; managed maintenance scheduling, spare parts, design modifications and factory performance analysis.',
     ],
   },
@@ -163,7 +165,7 @@ export const experience = [
     tags: ['Shift Maintenance', 'Design', 'Team Training'],
     points: [
       'Led shift maintenance activities and managed successful plant operations; hired and trained graduate engineers.',
-      'Evaluated new and modified design information — detail and assembly drawings, design calculations, system layouts and engineering specifications.',
+      'Evaluated new and modified design information detail and assembly drawings, design calculations, system layouts and engineering specifications.',
     ],
   },
   {
@@ -201,7 +203,7 @@ export const experience = [
     category: 'Plant Operations',
     tags: ['Textiles', 'Production Engineering'],
     points: [
-      'Supervised yarn production flows from raw-material stock to final product as shift supervisor, managing process, production and technical aspects to standard.',
+      'Supervised yarn production flows from raw material stock to final product as shift supervisor, managing process, production and technical aspects to standard.',
     ],
   },
 ];
@@ -209,7 +211,7 @@ export const experience = [
 export const achievements = [
   {
     title: 'Budget & cost delivery',
-    text: 'Led teams to consistently achieve budgeted results and cost-effective operations.',
+    text: 'Led teams to consistently achieve budgeted results and cost effective operations.',
   },
   {
     title: 'Operational systems',
@@ -276,7 +278,7 @@ export const portfolio = [
     src: './images/ai-ceo-portrait.jpg',
     title: 'Executive Portrait',
     category: 'Executive Portraits',
-    caption: 'Executive studio portrait — Senior Business Executive.',
+    caption: 'Executive studio portrait Senior Business Executive.',
   },
   {
     src: './images/ai-industrial-leader.jpg',
@@ -286,9 +288,9 @@ export const portfolio = [
   },
   {
     src: './images/with-granite-slab.jpg',
-    title: 'Dimension Stone — Polished Slab',
+    title: 'Dimension Stone  Polished Slab',
     category: 'Operations',
-    caption: 'With a polished granite slab at a stone processing facility — National Mining Corporation era.',
+    caption: 'With a polished granite slab at a stone processing facility National Mining Corporation era.',
   },
   {
     src: './images/granite-yard-visit.jpg',
@@ -298,7 +300,7 @@ export const portfolio = [
   },
   {
     src: './images/mining-site-group.jpg',
-    title: 'Mining & Quarry Site — Team Visit',
+    title: 'Mining & Quarry Site Team Visit',
     category: 'Plant & Projects',
     caption: 'With the team at a foggy highland mining site, PPE and masks on.',
   },
@@ -309,16 +311,10 @@ export const portfolio = [
     caption: 'In front of a new yellow Gaspari polishing line with the technical team.',
   },
   {
-    src: './images/plant-team-group.jpg',
-    title: 'Plant Team — Safety Vests On',
-    category: 'People & Teams',
-    caption: 'With plant engineers and operators in front of the new production line.',
-  },
-  {
     src: './images/factory-team-group.jpg',
     title: 'Factory Team Group Photo',
     category: 'People & Teams',
-    caption: 'Group photo with factory staff in uniform — building cohesive, high-performing teams.',
+    caption: 'Group photo with factory staff in uniform  building cohesive, high-performing teams.',
   },
   {
     src: './images/team-discussion.jpg',
@@ -334,26 +330,26 @@ export const portfolio = [
   },
   {
     src: './images/image1.jpg',
-    title: 'Professional Portrait',
-    category: 'Executive Portraits',
-    caption: 'Professional portrait photograph.',
+    title: 'Field Leadership',
+    category: 'Leadership',
+    caption: 'On-site leadership and project oversight.',
   },
   {
     src: './images/image2.jpg',
-    title: 'Leadership Moment',
-    category: 'Leadership',
-    caption: 'Capturing leadership in action.',
+    title: 'Plant Operations',
+    category: 'Operations',
+    caption: 'Overseeing operations in a manufacturing environment.',
   },
   {
     src: './images/image3.jpg',
-    title: 'Operational Excellence',
-    category: 'Operations',
-    caption: 'Operational excellence in manufacturing environment.',
+    title: 'Project Execution',
+    category: 'Plant & Projects',
+    caption: 'Managing project delivery and commissioning.',
   },
   {
     src: './images/image4.jpg',
-    title: 'Plant Operations',
-    category: 'Plant & Projects',
-    caption: 'Plant operations and project execution.',
+    title: 'Team Coordination',
+    category: 'People & Teams',
+    caption: 'Coordinating with plant staff and technical teams.',
   },
 ];
