@@ -89,10 +89,7 @@ export default function Hero() {
             <span>Performance</span>
             <span>Results</span>
           </div>
-          <div className="hero-media-caption">
-            <strong>GM — Great Abyssinia PLC</strong>
-            <span>More than production. A stronger performance.</span>
-          </div>
+         
         </div>
       </div>
 

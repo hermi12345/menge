@@ -14,8 +14,8 @@ export const profile = {
   whatsappHref: 'https://wa.me/251919509033',
   email: 'mengistu.girma@outlook.com',
   emailHref: 'mailto:mengistu.girma@outlook.com',
-  linkedin: 'https://www.linkedin.com/in/mengistu-girma',
-  linkedinDisplay: 'linkedin.com/in/mengistu-girma',
+  linkedin: 'https://www.linkedin.com/in/mengistu-girma-ba36b7239',
+  linkedinDisplay: 'linkedin.com/in/mengistu-girma-ba36b7239',
   cvPath: './docs/Mengistu-Girma-Zewudie-CV.pdf',
   summary:
     'Senior business executive with 19 years of industrial experience in heavy manufacturing, FMCG and industrial operations advancing from plant engineering to General Manager. Proven record of directing multi site operations, plant expansions and installations, cost reduction programmes and large scale industrial projects.',
